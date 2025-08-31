@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jpackage" name="commerce2">
+    <output-path>$PROJECT_DIR$/out/artifacts/commerce2</output-path>
+    <root id="root">
+      <element id="archive" name="commerce.jar">
+        <element id="module-output" name="Ecommerce" />
+      </element>
+    </root>
+  </artifact>
+</component>
